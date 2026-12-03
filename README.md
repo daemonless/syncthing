@@ -18,14 +18,8 @@ Syncthing replaces proprietary sync and cloud services with something open, trus
 | **Source** | [https://github.com/syncthing/syncthing](https://github.com/syncthing/syncthing) |
 | **Website** | [https://syncthing.net/](https://syncthing.net/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` | **Upstream Binary**. Built from official release. | Alternative build. |
-| `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
-| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -103,6 +97,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **Syncthing** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install syncthing
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -138,6 +140,13 @@ Open `http://<server>:8384` from another machine (the server's own browser can't
 | `22000` | TCP | Sync protocol (TCP/UDP) |
 | `22000` | UDP | Sync protocol (TCP/UDP) |
 | `21027` | UDP |  |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` | **Upstream Binary**. Built from official release. | Alternative build. |
+| `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
+| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
 **Architectures:** amd64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)

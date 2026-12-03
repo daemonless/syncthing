@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T10:30:47Z",
+  "generated": "2026-12-03T10:11:07Z",
   "image": "syncthing",
   "tags": {
     "latest": {
@@ -659,9 +659,9 @@
       }
     },
     "pkg": {
-      "app_version": "2.1.5_3",
+      "app_version": "2.1.5_4",
       "arch": "amd64",
-      "generated": "2026-11-15T09:15:39Z",
+      "generated": "2026-12-03T10:10:25Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -733,7 +733,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libarchive",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -761,7 +761,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libldns",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -803,14 +803,14 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl-lib",
-            "version": "15.1p4"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -824,7 +824,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-pkg-bootstrap",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -845,7 +845,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p6"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -880,7 +880,7 @@
               "CDDL-1.0"
             ],
             "name": "FreeBSD-zfs-lib",
-            "version": "15.1p1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -894,7 +894,7 @@
               "PD"
             ],
             "name": "FreeBSD-zoneinfo",
-            "version": "15.1p5"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -908,7 +908,14 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -933,10 +940,17 @@
           },
           {
             "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.3"
+          },
+          {
+            "licenses": [
               "MPL20"
             ],
             "name": "syncthing",
-            "version": "2.1.5_3"
+            "version": "2.1.5_4"
           }
         ],
         "go": [
@@ -1266,7 +1280,7 @@
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 39,
+        "freebsd": 41,
         "go": 63,
         "java": 0,
         "node": 0,
@@ -1274,7 +1288,7 @@
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 102
+        "total": 104
       }
     },
     "pkg-latest": {
