@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-03T10:11:07Z",
+  "generated": "2026-12-08T20:02:07Z",
   "image": "syncthing",
   "tags": {
     "latest": {
-      "app_version": "v2.1.7",
+      "app_version": "v2.2.0",
       "arch": "amd64",
-      "generated": "2026-11-30T10:01:25Z",
+      "generated": "2026-12-08T20:01:35Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -70,7 +70,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -189,7 +189,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -210,7 +210,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -266,14 +266,14 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -287,7 +287,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.2"
+            "version": "0.1.3"
           }
         ],
         "go": [
@@ -299,12 +299,12 @@
           {
             "name": "buf.build/go/protovalidate",
             "purl": "",
-            "version": "v1.4.0"
+            "version": "v1.4.1"
           },
           {
             "name": "cel.dev/cel-go",
             "purl": "",
-            "version": "v0.32.0"
+            "version": "v0.33.2"
           },
           {
             "name": "cel.dev/expr",
@@ -324,7 +324,7 @@
           {
             "name": "github.com/alecthomas/kong",
             "purl": "",
-            "version": "v1.16.1"
+            "version": "v1.17.0"
           },
           {
             "name": "github.com/antlr4-go/antlr/v4",
@@ -369,7 +369,7 @@
           {
             "name": "github.com/dustin/go-humanize",
             "purl": "",
-            "version": "v1.0.1"
+            "version": "v1.1.0"
           },
           {
             "name": "github.com/go-asn1-ber/asn1-ber",
@@ -384,7 +384,7 @@
           {
             "name": "github.com/gofrs/flock",
             "purl": "",
-            "version": "v0.13.1"
+            "version": "v0.13.2"
           },
           {
             "name": "github.com/golang/snappy",
@@ -454,7 +454,7 @@
           {
             "name": "github.com/ncruces/go-strftime",
             "purl": "",
-            "version": "v1.0.0"
+            "version": "v1.1.0"
           },
           {
             "name": "github.com/pierrec/lz4/v4",
@@ -494,7 +494,7 @@
           {
             "name": "github.com/quic-go/quic-go",
             "purl": "",
-            "version": "v0.63.0"
+            "version": "v0.65.0"
           },
           {
             "name": "github.com/rcrowley/go-metrics",
@@ -519,7 +519,7 @@
           {
             "name": "github.com/shirou/gopsutil/v4",
             "purl": "",
-            "version": "v4.26.9"
+            "version": "v4.26.10"
           },
           {
             "name": "github.com/syncthing/notify",
@@ -529,7 +529,7 @@
           {
             "name": "github.com/syncthing/syncthing",
             "purl": "",
-            "version": "v2.1.7"
+            "version": "v2.2.0"
           },
           {
             "name": "github.com/syndtr/goleveldb",
@@ -569,7 +569,7 @@
           {
             "name": "golang.org/x/crypto",
             "purl": "",
-            "version": "v0.57.0"
+            "version": "v0.59.0"
           },
           {
             "name": "golang.org/x/exp",
@@ -579,17 +579,17 @@
           {
             "name": "golang.org/x/net",
             "purl": "",
-            "version": "v0.60.0"
+            "version": "v0.62.0"
           },
           {
             "name": "golang.org/x/sys",
             "purl": "",
-            "version": "v0.48.0"
+            "version": "v0.50.0"
           },
           {
             "name": "golang.org/x/text",
             "purl": "",
-            "version": "v0.42.0"
+            "version": "v0.44.0"
           },
           {
             "name": "golang.org/x/time",
@@ -614,7 +614,7 @@
           {
             "name": "modernc.org/libc",
             "purl": "",
-            "version": "v1.77.1"
+            "version": "v1.80.1"
           },
           {
             "name": "modernc.org/mathutil",
@@ -629,12 +629,12 @@
           {
             "name": "modernc.org/sqlite",
             "purl": "",
-            "version": "v1.60.1"
+            "version": "v1.62.0"
           },
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.27.3"
+            "version": "v1.27.4"
           }
         ],
         "java": [],
