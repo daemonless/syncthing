@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-13T23:11:38Z",
+  "generated": "2026-12-23T07:34:53Z",
   "image": "syncthing",
   "tags": {
     "latest": {
       "app_version": "v2.2.0",
       "arch": "amd64",
-      "generated": "2026-12-08T20:01:35Z",
+      "generated": "2026-12-23T07:34:18Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -252,7 +252,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
